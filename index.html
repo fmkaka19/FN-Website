@@ -3,204 +3,1491 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Malik Farhan - Web Developer</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <meta name="description" content="Professional Portfolio of Farhan Nadeem, a passionate Full Stack Developer & Automation Specialist specializing in building modern, responsive, secure, and high-performance websites, web applications, and automated workflows.">
+    <meta name="keywords" content="Farhan Nadeem, Full Stack Developer, Automation Specialist, Web Developer Portfolio, Custom Website Development, Laravel Developer, Node.js Developer, React.js, n8n, Make, Zapier, Automation Solutions">
+    <meta name="author" content="Farhan Nadeem">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Farhan Nadeem | Full Stack Developer & Automation Specialist Portfolio">
+    <meta property="og:description" content="Building modern, fast, secure web solutions and intelligent automation workflows. Explore services, portfolio projects, and custom systems.">
+    <meta property="og:image" content="assets/project_portfolio.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Farhan Nadeem | Full Stack Developer & Automation Specialist Portfolio">
+    <meta property="twitter:description" content="Building modern, fast, secure web solutions and intelligent automation workflows. Explore services, portfolio projects, and custom systems.">
+    <meta property="twitter:image" content="assets/project_portfolio.png">
+
+    <title>Farhan Nadeem | Full Stack Developer & Automation Specialist</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <h3>FN</h3>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-progress"></div>
+    </div>
+
+    <!-- Preloader Overlay -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">&lt;FN/&gt;</div>
+            <div class="preloader-progress-bar">
+                <div class="preloader-progress-fill"></div>
             </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#skills" class="nav-link">Skills</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">Contact</a>
-                </li>
-            </ul>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+            <div class="preloader-percentage">0%</div>
+        </div>
+    </div>
+
+    <!-- Animated Background Blobs -->
+    <div class="bg-blobs-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="site-header" id="header">
+        <div class="container header-container">
+            <a href="#hero" class="logo" id="logo-link" aria-label="Farhan Nadeem Portfolio Home">
+                <img src="assets/logo.jpg" alt="FN Logo" class="logo-img">
+                <span class="logo-text">FN</span>
+            </a>
+            
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#automation" class="nav-link">Automation</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#process" class="nav-link">Process</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-cta">
+                <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
             </div>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <h1 class="hero-title">
-                    Hi, I'm <span class="highlight">Malik Farhan</span>
-                </h1>
-                <h2 class="hero-subtitle">Web Developer</h2>
-                <p class="hero-description">
-                    Passionate about creating beautiful, functional, and user-centered digital experiences.
-                    Specializing in modern web technologies to bring ideas to life.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                    <a href="#skills" class="btn btn-secondary">View Skills</a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <div class="profile-card">
-                    <div class="profile-avatar">
-                        <i class="fas fa-user"></i>
-                    </div>
-                    <div class="profile-info">
-                        <h3>Malik Farhan</h3>
-                        <p>Web Developer</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>
-                        I'm a passionate web developer with a strong foundation in HTML, CSS, and JavaScript. 
-                        I love building responsive, user-friendly websites that not only look great but also 
-                        provide exceptional user experiences.
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content reveal reveal-left">
+                    <span class="hero-subtitle">Available for Freelance & Contract</span>
+                    <h1 class="hero-title">Farhan Nadeem</h1>
+                    <h2 class="hero-tagline">Full Stack Developer & Automation Specialist</h2>
+                    <p class="hero-desc text-gradient">Building Intelligent Automations & High-Performance Web Solutions</p>
+                    <p class="hero-intro">
+                        I specialize in building modern web applications and intelligent, connected automation workflows. From custom business management dashboards to AI-powered n8n and Zapier systems, I deliver end-to-end digital solutions focused on clean code, operational efficiency, and scalable architecture.
                     </p>
-                    <p>
-                        My journey in web development started with a curiosity about how websites work, 
-                        and it has evolved into a career where I get to solve problems and create innovative 
-                        solutions every day.
-                    </p>
-                    <div class="about-details">
-                        <div class="detail-item">
-                            <i class="fas fa-code"></i>
-                            <span>Clean, Efficient Code</span>
-                        </div>
-                        <div class="detail-item">
-                            <i class="fas fa-mobile-alt"></i>
-                            <span>Responsive Design</span>
-                        </div>
-                        <div class="detail-item">
-                            <i class="fas fa-rocket"></i>
-                            <span>Performance Optimized</span>
-                        </div>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+                    </div>
+                </div>
+                
+                <div class="hero-image-wrapper reveal reveal-right">
+                    <div class="image-border-glow">
+                        <img src="assets/profile.jpg" alt="Farhan Nadeem - Full Stack Developer & Automation Specialist" class="hero-profile-img" width="400" height="400" loading="eager">
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+            
+            <!-- Hero Aurora Background -->
+            <div class="hero-aurora-bg">
+                <canvas id="hero-canvas"></canvas>
+            </div>
+        </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-html5"></i>
-                    </div>
-                    <h3>HTML5</h3>
-                    <p>Semantic markup, accessibility, SEO optimization</p>
-                    <div class="skill-level">
-                        <div class="skill-bar" style="width: 90%"></div>
-                    </div>
+        <!-- About Section -->
+        <section class="about-section section-padding" id="about">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="subtitle">About Me</span>
+                    <h2 class="section-title">Who is Farhan Nadeem?</h2>
+                    <p class="section-desc">A deep dive into my professional background, philosophy, and dedication to code craftsmanship.</p>
                 </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-css3-alt"></i>
+                
+                <div class="about-grid">
+                    <div class="about-text-content reveal reveal-left">
+                        <h3>Turning Ideas Into High-Performance Digital Realities</h3>
+                        <p>
+                            I am a Full Stack Developer with expertise in both front-end and back-end development. My passion lies in crafting functional, scalable, and visually appealing web applications that solve real-world problems. 
+                        </p>
+                        <p>
+                            I approach development with a strong commitment to constant learning and strict attention to detail. Whether it is designing an intuitive dashboard or writing complex database queries, my goal is always to deliver clean, maintainable code that stands the test of time.
+                        </p>
+                        
+                        <div class="about-stats-grid">
+                            <div class="stat-card">
+                                <span class="stat-number">5+</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">50+</span>
+                                <span class="stat-label">Projects Completed</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">99%</span>
+                                <span class="stat-label">Client Satisfaction</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">24/7</span>
+                                <span class="stat-label">Support Available</span>
+                            </div>
+                        </div>
                     </div>
-                    <h3>CSS3</h3>
-                    <p>Responsive design, animations, modern layouts</p>
-                    <div class="skill-level">
-                        <div class="skill-bar" style="width: 85%"></div>
-                    </div>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-js"></i>
-                    </div>
-                    <h3>JavaScript</h3>
-                    <p>ES6+, DOM manipulation, async programming</p>
-                    <div class="skill-level">
-                        <div class="skill-bar" style="width: 80%"></div>
+                    
+                    <div class="about-details-content reveal reveal-right">
+                        <div class="card glass-card professional-card">
+                            <h3 class="card-title text-violet">My Core Values</h3>
+                            <ul class="values-list">
+                                <li>
+                                    <i data-lucide="check-circle-2" class="text-cyan value-icon"></i>
+                                    <div>
+                                        <strong>Clean & Maintainable Code:</strong> I build each module with meticulous precision and follow coding best practices.
+                                    </div>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle-2" class="text-cyan value-icon"></i>
+                                    <div>
+                                        <strong>Continuous Growth:</strong> Embracing new technologies and frameworks is at the center of my career.
+                                    </div>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle-2" class="text-cyan value-icon"></i>
+                                    <div>
+                                        <strong>Clear Communication:</strong> Bridging the gap between technical complexity and business logic.
+                                    </div>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle-2" class="text-cyan value-icon"></i>
+                                    <div>
+                                        <strong>Client Trust:</strong> Securing, optimizing, and supporting applications long after launch.
+                                    </div>
+                                </li>
+                            </ul>
+                            
+                            <div class="resume-download-wrapper">
+                                <a href="#contact" class="btn btn-primary btn-full-width">
+                                    <i data-lucide="download" class="btn-icon"></i> Download Resume CV
+                                </a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Let's Connect!</h3>
-                    <p>I'm always interested in hearing about new projects and opportunities.</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <span>malik.farhan@example.com</span>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <span>+1 (555) 123-4567</span>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Your City, Country</span>
-                        </div>
-                    </div>
-                    <div class="social-links">
-                        <a href="#" class="social-link">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="#" class="social-link">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="#" class="social-link">
-                            <i class="fab fa-twitter"></i>
-                        </a>
-                    </div>
+        <!-- Services Section -->
+        <section class="services-section section-padding" id="services">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="subtitle">My Offerings</span>
+                    <h2 class="section-title">Professional Services</h2>
+                    <p class="section-desc">Complete digital solutions tailored to your unique business challenges, engineered for scalability and speed.</p>
                 </div>
-                <div class="contact-form">
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="card glass-card service-card reveal reveal-up">
+                        <div class="service-icon-box bg-violet">
+                            <i data-lucide="globe" class="service-icon"></i>
                         </div>
-                        <div class="form-group">
-                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <h3>Custom Website Development</h3>
+                        <p>Fully bespoke corporate websites built to match your brand, optimize conversions, and stand out from competitors.</p>
+                    </div>
+                    
+                    <!-- Service 2 -->
+                    <div class="card glass-card service-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <div class="service-icon-box bg-cyan">
+                            <i data-lucide="layers" class="service-icon"></i>
                         </div>
-                        <div class="form-group">
-                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <h3>Full Stack Web Application Development</h3>
+                        <p>End-to-end interactive applications using React, Node.js, and Laravel, supporting secure user management and workflows.</p>
+                    </div>
+                    
+                    <!-- Service 3 -->
+                    <div class="card glass-card service-card reveal reveal-up" style="transition-delay: 200ms;">
+                        <div class="service-icon-box bg-emerald">
+                            <i data-lucide="tablet-smartphone" class="service-icon"></i>
                         </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
+                        <h3>Responsive Website Design</h3>
+                        <p>Mobile-first designs that offer seamless navigation and perfect layouts across all mobile, tablet, and desktop viewports.</p>
+                    </div>
+                    
+                    <!-- Service 4 -->
+                    <div class="card glass-card service-card reveal reveal-up">
+                        <div class="service-icon-box bg-orange">
+                            <i data-lucide="layout-template" class="service-icon"></i>
+                        </div>
+                        <h3>WordPress Development</h3>
+                        <p>Custom WordPress theme development, Elementor setups, and complex plugin configurations without bloat.</p>
+                    </div>
+                    
+                    <!-- Service 5 -->
+                    <div class="card glass-card service-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <div class="service-icon-box bg-pink">
+                            <i data-lucide="shopping-cart" class="service-icon"></i>
+                        </div>
+                        <h3>E-Commerce Website Development</h3>
+                        <p>High-converting online stores built on Laravel or WooCommerce, integrating secure payment portals and stock management.</p>
+                    </div>
+                    
+                    <!-- Service 6 -->
+                    <div class="card glass-card service-card reveal reveal-up" style="transition-delay: 200ms;">
+                        <div class="service-icon-box bg-blue">
+                            <i data-lucide="database" class="service-icon"></i>
+                        </div>
+                        <h3>CRM & Management Systems</h3>
+                        <p>Tailored administrative boards, customer relationship tools, and analytics dashboards to automate business processes.</p>
+                    </div>
+                    
+                    <!-- Service 7 -->
+                    <div class="card glass-card service-card reveal reveal-up">
+                        <div class="service-icon-box bg-purple">
+                            <i data-lucide="link" class="service-icon"></i>
+                        </div>
+                        <h3>API Integration</h3>
+                        <p>Seamlessly connecting third-party services, REST APIs, GraphQL points, payment gateways, and social platforms.</p>
+                    </div>
+                    
+                    <!-- Service 8 -->
+                    <div class="card glass-card service-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <div class="service-icon-box bg-red">
+                            <i data-lucide="zap" class="service-icon"></i>
+                        </div>
+                        <h3>Website Optimization</h3>
+                        <p>Code cleaning, image optimization, caching strategies, and Core Web Vitals refinement for lightning-fast speeds.</p>
+                    </div>
+                    
+                    <!-- Service 9 -->
+                    <div class="card glass-card service-card reveal reveal-up" style="transition-delay: 200ms;">
+                        <div class="service-icon-box bg-teal">
+                            <i data-lucide="shield-check" class="service-icon"></i>
+                        </div>
+                        <h3>Website Maintenance & Support</h3>
+                        <p>Continuous updates, security checks, database backups, bug fixing, and monitoring to keep your web platform safe.</p>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section section-padding" id="skills">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="subtitle">My Stack</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <p class="section-desc">An overview of the technologies, libraries, and tools I use to bring modern digital concepts to life.</p>
+                </div>
+                
+                <div class="skills-tabs-container reveal">
+                    <div class="skills-tab-headers">
+                        <button class="tab-btn active" data-target="frontend">Frontend</button>
+                        <button class="tab-btn" data-target="backend">Backend</button>
+                        <button class="tab-btn" data-target="database">Database</button>
+                        <button class="tab-btn" data-target="cms">CMS</button>
+                        <button class="tab-btn" data-target="tools">Tools</button>
+                    </div>
+                    
+                    <div class="skills-tab-content">
+                        <!-- Frontend -->
+                        <div class="tab-panel active" id="frontend">
+                            <div class="skills-grid">
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">HTML5</span>
+                                        <span class="skill-percentage">95%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">CSS3</span>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">JavaScript</span>
+                                        <span class="skill-percentage">92%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 92%;"></div></div>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Bootstrap</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Tailwind CSS</span>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">React.js</span>
+                                        <span class="skill-percentage">88%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 88%;"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Backend -->
+                        <div class="tab-panel" id="backend">
+                            <div class="skills-grid">
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">PHP</span>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Laravel</span>
+                                        <span class="skill-percentage">88%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 88%;"></div></div>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Node.js</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Express.js</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Database -->
+                        <div class="tab-panel" id="database">
+                            <div class="skills-grid">
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">MySQL</span>
+                                        <span class="skill-percentage">88%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 88%;"></div></div>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">MongoDB</span>
+                                        <span class="skill-percentage">82%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 82%;"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- CMS -->
+                        <div class="tab-panel" id="cms">
+                            <div class="skills-grid">
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">WordPress</span>
+                                        <span class="skill-percentage">92%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 92%;"></div></div>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Elementor</span>
+                                        <span class="skill-percentage">95%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Tools -->
+                        <div class="tab-panel" id="tools">
+                            <div class="skills-grid">
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Git</span>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">GitHub</span>
+                                        <span class="skill-percentage">92%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 92%;"></div></div>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">VS Code</span>
+                                        <span class="skill-percentage">95%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Figma</span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Postman</span>
+                                        <span class="skill-percentage">88%</span>
+                                    </div>
+                                    <div class="skill-progress-bar"><div class="skill-progress" style="width: 88%;"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Automation Solutions Section -->
+        <section class="automation-section section-padding" id="automation">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="subtitle">Workflow Optimization</span>
+                    <h2 class="section-title">Automation Solutions</h2>
+                    <p class="section-desc">I build intelligent automation solutions that simplify repetitive tasks, improve productivity, and connect different platforms into one efficient workflow. From business process automation to AI-powered solutions, I create systems that save time, reduce manual work, and improve operational efficiency.</p>
+                </div>
+                
+                <!-- Automation Services -->
+                <div class="automation-services-grid">
+                    <!-- Service 1 -->
+                    <div class="card glass-card automation-service-card reveal reveal-up">
+                        <div class="automation-service-icon-box">
+                            <i data-lucide="cpu"></i>
+                        </div>
+                        <div class="automation-service-text">
+                            <h3>AI Workflow Automation</h3>
+                            <p>Leveraging LLMs and generative AI tools to automate complex decision-making, text generation, and data parsing processes.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 2 -->
+                    <div class="card glass-card automation-service-card reveal reveal-up" style="transition-delay: 50ms;">
+                        <div class="automation-service-icon-box">
+                            <i data-lucide="briefcase"></i>
+                        </div>
+                        <div class="automation-service-text">
+                            <h3>Business Process Automation</h3>
+                            <p>Mapping and translating manual administrative business operations into seamless, automated software procedures.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 3 -->
+                    <div class="card glass-card automation-service-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <div class="automation-service-icon-box">
+                            <i data-lucide="users"></i>
+                        </div>
+                        <div class="automation-service-text">
+                            <h3>CRM Automation</h3>
+                            <p>Connecting CRM databases to update contacts, synchronize pipeline stages, and trigger automatic follow-ups.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 4 -->
+                    <div class="card glass-card automation-service-card reveal reveal-up">
+                        <div class="automation-service-icon-box">
+                            <i data-lucide="target"></i>
+                        </div>
+                        <div class="automation-service-text">
+                            <h3>Lead Generation Automation</h3>
+                            <p>Auto-capturing inbound leads from social platforms, ads, or forms and mapping them directly to sales pipelines.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 5 -->
+                    <div class="card glass-card automation-service-card reveal reveal-up" style="transition-delay: 50ms;">
+                        <div class="automation-service-icon-box">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div class="automation-service-text">
+                            <h3>Email Automation</h3>
+                            <p>Designing conditional drip campaigns, welcome sequences, transactional email scripts, and personalized alerts.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 6 -->
+                    <div class="card glass-card automation-service-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <div class="automation-service-icon-box">
+                            <i data-lucide="message-square"></i>
+                        </div>
+                        <div class="automation-service-text">
+                            <h3>WhatsApp Automation</h3>
+                            <p>Integrating WhatsApp Business APIs to trigger contextual message templates, status updates, and bot responses.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 7 -->
+                    <div class="card glass-card automation-service-card reveal reveal-up">
+                        <div class="automation-service-icon-box">
+                            <i data-lucide="link"></i>
+                        </div>
+                        <div class="automation-service-text">
+                            <h3>API Integrations</h3>
+                            <p>Building secure custom integrations between proprietary systems and third-party software using RESTful standards.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 8 -->
+                    <div class="card glass-card automation-service-card reveal reveal-up" style="transition-delay: 50ms;">
+                        <div class="automation-service-icon-box">
+                            <i data-lucide="refresh-cw"></i>
+                        </div>
+                        <div class="automation-service-text">
+                            <h3>Data Synchronization</h3>
+                            <p>Enforcing real-time, bi-directional data flow consistency across multiple clouds, apps, and internal databases.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 9 -->
+                    <div class="card glass-card automation-service-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <div class="automation-service-icon-box">
+                            <i data-lucide="binary"></i>
+                        </div>
+                        <div class="automation-service-text">
+                            <h3>Web Scraping & Data Collection</h3>
+                            <p>Writing headless scraper utilities to harvest public web intelligence, analyze competitor data, and organize reports.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 10 -->
+                    <div class="card glass-card automation-service-card reveal reveal-up">
+                        <div class="automation-service-icon-box">
+                            <i data-lucide="calendar"></i>
+                        </div>
+                        <div class="automation-service-text">
+                            <h3>Task Scheduling</h3>
+                            <p>Setting up robust cron jobs and time-triggers to manage recurring database cleanups, backups, and reports automatically.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 11 -->
+                    <div class="card glass-card automation-service-card reveal reveal-up" style="transition-delay: 50ms;">
+                        <div class="automation-service-icon-box">
+                            <i data-lucide="bot"></i>
+                        </div>
+                        <div class="automation-service-text">
+                            <h3>AI Chatbot Integration</h3>
+                            <p>Deploying chat interfaces connected to OpenAI APIs, custom knowledge bases, and tools to handle customer queries.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 12 -->
+                    <div class="card glass-card automation-service-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <div class="automation-service-icon-box">
+                            <i data-lucide="share-2"></i>
+                        </div>
+                        <div class="automation-service-text">
+                            <h3>Social Media Automation</h3>
+                            <p>Auto-posting updates, aggregating content streams, and cross-publishing articles across social platforms.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 13 -->
+                    <div class="card glass-card automation-service-card reveal reveal-up">
+                        <div class="automation-service-icon-box">
+                            <i data-lucide="check-square"></i>
+                        </div>
+                        <div class="automation-service-text">
+                            <h3>Form Automation</h3>
+                            <p>Auto-processing web form submissions, sending validation updates, and generating formatted PDF deliverables.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 14 -->
+                    <div class="card glass-card automation-service-card reveal reveal-up" style="transition-delay: 50ms;">
+                        <div class="automation-service-icon-box">
+                            <i data-lucide="bar-chart-3"></i>
+                        </div>
+                        <div class="automation-service-text">
+                            <h3>Reporting & Dashboard Automation</h3>
+                            <p>Consolidating data metrics from various platforms into clear, auto-updating Google Sheets or web dashboards.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Service 15 -->
+                    <div class="card glass-card automation-service-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <div class="automation-service-icon-box">
+                            <i data-lucide="settings"></i>
+                        </div>
+                        <div class="automation-service-text">
+                            <h3>Custom Automation Solutions</h3>
+                            <p>Engineering bespoke script libraries and workflow setups tailored for your business workflow bottle-necks.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Automation Technologies -->
+                <h3 class="automation-tech-title reveal">Automation Technologies</h3>
+                <div class="automation-tech-grid">
+                    <!-- Tech 1 -->
+                    <div class="automation-tech-card reveal reveal-up">
+                        <div class="tech-icon-wrapper"><i data-lucide="workflow"></i></div>
+                        <span>n8n</span>
+                    </div>
+                    <!-- Tech 2 -->
+                    <div class="automation-tech-card reveal reveal-up" style="transition-delay: 50ms;">
+                        <div class="tech-icon-wrapper"><i data-lucide="shuffle"></i></div>
+                        <span>Make (Integromat)</span>
+                    </div>
+                    <!-- Tech 3 -->
+                    <div class="automation-tech-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <div class="tech-icon-wrapper"><i data-lucide="zap"></i></div>
+                        <span>Zapier</span>
+                    </div>
+                    <!-- Tech 4 -->
+                    <div class="automation-tech-card reveal reveal-up" style="transition-delay: 150ms;">
+                        <div class="tech-icon-wrapper"><i data-lucide="sparkles"></i></div>
+                        <span>OpenAI API</span>
+                    </div>
+                    <!-- Tech 5 -->
+                    <div class="automation-tech-card reveal reveal-up">
+                        <div class="tech-icon-wrapper"><i data-lucide="code"></i></div>
+                        <span>REST APIs</span>
+                    </div>
+                    <!-- Tech 6 -->
+                    <div class="automation-tech-card reveal reveal-up" style="transition-delay: 50ms;">
+                        <div class="tech-icon-wrapper"><i data-lucide="webhook"></i></div>
+                        <span>Webhooks</span>
+                    </div>
+                    <!-- Tech 7 -->
+                    <div class="automation-tech-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <div class="tech-icon-wrapper"><i data-lucide="box"></i></div>
+                        <span>Node.js</span>
+                    </div>
+                    <!-- Tech 8 -->
+                    <div class="automation-tech-card reveal reveal-up" style="transition-delay: 150ms;">
+                        <div class="tech-icon-wrapper"><i data-lucide="terminal"></i></div>
+                        <span>Python</span>
+                    </div>
+                    <!-- Tech 9 -->
+                    <div class="automation-tech-card reveal reveal-up">
+                        <div class="tech-icon-wrapper"><i data-lucide="table"></i></div>
+                        <span>Google Sheets API</span>
+                    </div>
+                    <!-- Tech 10 -->
+                    <div class="automation-tech-card reveal reveal-up" style="transition-delay: 50ms;">
+                        <div class="tech-icon-wrapper"><i data-lucide="mail"></i></div>
+                        <span>Gmail API</span>
+                    </div>
+                    <!-- Tech 11 -->
+                    <div class="automation-tech-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <div class="tech-icon-wrapper"><i data-lucide="message-square"></i></div>
+                        <span>WhatsApp Business API</span>
+                    </div>
+                    <!-- Tech 12 -->
+                    <div class="automation-tech-card reveal reveal-up" style="transition-delay: 150ms;">
+                        <div class="tech-icon-wrapper"><i data-lucide="github"></i></div>
+                        <span>GitHub API</span>
+                    </div>
+                </div>
+                
+                <!-- Why Choose My Automation Solutions -->
+                <div class="why-choose-automation">
+                    <h3 class="reveal">Why Choose My Automation Solutions</h3>
+                    <div class="why-choose-automation-grid">
+                        <div class="why-choose-automation-card reveal reveal-left">
+                            <i data-lucide="check-circle-2" class="why-choose-automation-icon"></i>
+                            <span>Reduce Manual Work</span>
+                        </div>
+                        <div class="why-choose-automation-card reveal reveal-right">
+                            <i data-lucide="check-circle-2" class="why-choose-automation-icon"></i>
+                            <span>Save Time</span>
+                        </div>
+                        <div class="why-choose-automation-card reveal reveal-left">
+                            <i data-lucide="check-circle-2" class="why-choose-automation-icon"></i>
+                            <span>Improve Productivity</span>
+                        </div>
+                        <div class="why-choose-automation-card reveal reveal-right">
+                            <i data-lucide="check-circle-2" class="why-choose-automation-icon"></i>
+                            <span>AI-Powered Workflows</span>
+                        </div>
+                        <div class="why-choose-automation-card reveal reveal-left">
+                            <i data-lucide="check-circle-2" class="why-choose-automation-icon"></i>
+                            <span>Faster Business Operations</span>
+                        </div>
+                        <div class="why-choose-automation-card reveal reveal-right">
+                            <i data-lucide="check-circle-2" class="why-choose-automation-icon"></i>
+                            <span>Secure Integrations</span>
+                        </div>
+                        <div class="why-choose-automation-card reveal reveal-left">
+                            <i data-lucide="check-circle-2" class="why-choose-automation-icon"></i>
+                            <span>Reliable Performance</span>
+                        </div>
+                        <div class="why-choose-automation-card reveal reveal-right">
+                            <i data-lucide="check-circle-2" class="why-choose-automation-icon"></i>
+                            <span>Scalable Solutions</span>
+                        </div>
+                        <div class="why-choose-automation-card reveal reveal-left">
+                            <i data-lucide="check-circle-2" class="why-choose-automation-icon"></i>
+                            <span>Easy Maintenance</span>
+                        </div>
+                        <div class="why-choose-automation-card reveal reveal-right">
+                            <i data-lucide="check-circle-2" class="why-choose-automation-icon"></i>
+                            <span>Business Growth</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Automation Projects -->
+                <h3 class="automation-tech-title reveal">Automation Projects</h3>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="card glass-card project-card reveal reveal-up">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_chatbot.png" alt="AI Customer Support Chatbot" class="project-img" loading="lazy" width="600" height="380">
+                            <div class="project-category-badge">n8n & OpenAI</div>
+                        </div>
+                        <div class="project-info-content">
+                            <h3>AI Customer Support Chatbot</h3>
+                            <p class="project-desc">An intelligent customer support bot connected to a custom company knowledge base. Automates routing, tags tickets, and resolves up to 70% of support queries instantly.</p>
+                            <div class="project-tech-tags">
+                                <span>n8n</span>
+                                <span>OpenAI API</span>
+                                <span>Vector DB</span>
+                                <span>Webhooks</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                                    <i data-lucide="external-link" class="btn-icon-sm"></i> Live Demo
+                                </a>
+                                <a href="#contact" class="btn btn-outline btn-sm">
+                                    <i data-lucide="info" class="btn-icon-sm"></i> View Details
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Project 2 -->
+                    <article class="card glass-card project-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_whatsapp.png" alt="WhatsApp Business Automation" class="project-img" loading="lazy" width="600" height="380">
+                            <div class="project-category-badge">WhatsApp API & Node</div>
+                        </div>
+                        <div class="project-info-content">
+                            <h3>WhatsApp Business Automation</h3>
+                            <p class="project-desc">A transactional messaging system triggering templates, order confirmations, dynamic delivery tracking notifications, and support tickets via WhatsApp API.</p>
+                            <div class="project-tech-tags">
+                                <span>WhatsApp API</span>
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                                    <i data-lucide="external-link" class="btn-icon-sm"></i> Live Demo
+                                </a>
+                                <a href="#contact" class="btn btn-outline btn-sm">
+                                    <i data-lucide="info" class="btn-icon-sm"></i> View Details
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Project 3 -->
+                    <article class="card glass-card project-card reveal reveal-up">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_crm_workflow.png" alt="CRM Workflow Automation" class="project-img" loading="lazy" width="600" height="380">
+                            <div class="project-category-badge">Make & HubSpot</div>
+                        </div>
+                        <div class="project-info-content">
+                            <h3>CRM Workflow Automation</h3>
+                            <p class="project-desc">End-to-end sync that updates CRM deal cards, automatically assigns tasks to sales representatives, sends internal Slack alerts, and generates contracts.</p>
+                            <div class="project-tech-tags">
+                                <span>Make (Integromat)</span>
+                                <span>HubSpot API</span>
+                                <span>Slack API</span>
+                                <span>Google Docs</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                                    <i data-lucide="external-link" class="btn-icon-sm"></i> Live Demo
+                                </a>
+                                <a href="#contact" class="btn btn-outline btn-sm">
+                                    <i data-lucide="info" class="btn-icon-sm"></i> View Details
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Project 4 -->
+                    <article class="card glass-card project-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_email_automation.png" alt="Email Marketing Automation" class="project-img" loading="lazy" width="600" height="380">
+                            <div class="project-category-badge">Zapier & Mailchimp</div>
+                        </div>
+                        <div class="project-info-content">
+                            <h3>Email Marketing Automation</h3>
+                            <p class="project-desc">Automated lead nurtures filtering and segmenting incoming newsletter subscribers, scheduling custom triggers, and scoring subscriber behavior engagement.</p>
+                            <div class="project-tech-tags">
+                                <span>Zapier</span>
+                                <span>Mailchimp API</span>
+                                <span>ActiveCampaign</span>
+                                <span>Webhooks</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                                    <i data-lucide="external-link" class="btn-icon-sm"></i> Live Demo
+                                </a>
+                                <a href="#contact" class="btn btn-outline btn-sm">
+                                    <i data-lucide="info" class="btn-icon-sm"></i> View Details
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Project 5 -->
+                    <article class="card glass-card project-card reveal reveal-up">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_booking.png" alt="Appointment Booking System" class="project-img" loading="lazy" width="600" height="380">
+                            <div class="project-category-badge">Cal.com & Zapier</div>
+                        </div>
+                        <div class="project-info-content">
+                            <h3>Appointment Booking System</h3>
+                            <p class="project-desc">Connects booking calendars with payment processors, drafts dynamic Google Meet URLs, sends SMS reminders, and auto-logs appointments to databases.</p>
+                            <div class="project-tech-tags">
+                                <span>Zapier</span>
+                                <span>Cal.com API</span>
+                                <span>Twilio SMS</span>
+                                <span>Google Calendar</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                                    <i data-lucide="external-link" class="btn-icon-sm"></i> Live Demo
+                                </a>
+                                <a href="#contact" class="btn btn-outline btn-sm">
+                                    <i data-lucide="info" class="btn-icon-sm"></i> View Details
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Project 6 -->
+                    <article class="card glass-card project-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_dashboard.png" alt="Data Collection & Reporting Dashboard" class="project-img" loading="lazy" width="600" height="380">
+                            <div class="project-category-badge">Python & n8n</div>
+                        </div>
+                        <div class="project-info-content">
+                            <h3>Data Collection & Reporting Dashboard</h3>
+                            <p class="project-desc">A scheduling workflow that scrapes market analytics daily, summarizes key metrics using OpenAI, maps trends, and delivers direct PDF reports to Slack.</p>
+                            <div class="project-tech-tags">
+                                <span>n8n</span>
+                                <span>Python Scraper</span>
+                                <span>Google Sheets</span>
+                                <span>Slack API</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                                    <i data-lucide="external-link" class="btn-icon-sm"></i> Live Demo
+                                </a>
+                                <a href="#contact" class="btn btn-outline btn-sm">
+                                    <i data-lucide="info" class="btn-icon-sm"></i> View Details
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Me Section -->
+        <section class="why-choose-me-section section-padding" id="why-choose-me">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="subtitle">My Advantage</span>
+                    <h2 class="section-title">Why Choose Me</h2>
+                    <p class="section-desc">I don't just write code; I develop scalable, secure solutions that elevate your business logic and brand values.</p>
+                </div>
+                
+                <div class="why-grid">
+                    <!-- Value 1 -->
+                    <div class="card glass-card value-card reveal reveal-up">
+                        <i data-lucide="code" class="value-card-icon text-violet"></i>
+                        <h3>Clean & Maintainable Code</h3>
+                        <p>Strict adherence to industry coding principles ensures developers can easily extend the platform in the future.</p>
+                    </div>
+                    
+                    <!-- Value 2 -->
+                    <div class="card glass-card value-card reveal reveal-up" style="transition-delay: 50ms;">
+                        <i data-lucide="smartphone" class="value-card-icon text-cyan"></i>
+                        <h3>Responsive Design</h3>
+                        <p>Each page is crafted to automatically scale, render, and react beautifully on devices of all sizes.</p>
+                    </div>
+                    
+                    <!-- Value 3 -->
+                    <div class="card glass-card value-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <i data-lucide="gauge" class="value-card-icon text-emerald"></i>
+                        <h3>Fast Performance</h3>
+                        <p>Optimized image loading, caching, and clean DOM trees mean your visitors never wait for content to display.</p>
+                    </div>
+                    
+                    <!-- Value 4 -->
+                    <div class="card glass-card value-card reveal reveal-up" style="transition-delay: 150ms;">
+                        <i data-lucide="search" class="value-card-icon text-orange"></i>
+                        <h3>SEO-Friendly Development</h3>
+                        <p>Semantic HTML5 structure and optimized metadata help search engine spiders easily parse your website.</p>
+                    </div>
+                    
+                    <!-- Value 5 -->
+                    <div class="card glass-card value-card reveal reveal-up">
+                        <i data-lucide="lock" class="value-card-icon text-pink"></i>
+                        <h3>Secure Coding Practices</h3>
+                        <p>Preventing SQL injection, XSS attacks, and setting up strict route validations protect sensitive customer data.</p>
+                    </div>
+                    
+                    <!-- Value 6 -->
+                    <div class="card glass-card value-card reveal reveal-up" style="transition-delay: 50ms;">
+                        <i data-lucide="sparkles" class="value-card-icon text-blue"></i>
+                        <h3>Modern UI/UX</h3>
+                        <p>Striking modern templates, smooth animations, and comfortable navigation layouts increase user retention.</p>
+                    </div>
+                    
+                    <!-- Value 7 -->
+                    <div class="card glass-card value-card reveal reveal-up" style="transition-delay: 100ms;">
+                        <i data-lucide="calendar-check-2" class="value-card-icon text-purple"></i>
+                        <h3>On-Time Delivery</h3>
+                        <p>Breaking down tasks into milestones, providing progress updates, and meeting deadlines without exception.</p>
+                    </div>
+                    
+                    <!-- Value 8 -->
+                    <div class="card glass-card value-card reveal reveal-up" style="transition-delay: 150ms;">
+                        <i data-lucide="message-square" class="value-card-icon text-teal"></i>
+                        <h3>Professional Communication</h3>
+                        <p>Transparent progress reporting, clear documentation, and standard technical consulting throughout production.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section class="projects-section section-padding" id="projects">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="subtitle">My Portfolio</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-desc">Explore a selection of recent web development projects showcasing technical capability, design aesthetics, and user experience.</p>
+                </div>
+                
+                <!-- Project Filter Buttons -->
+                <div class="projects-filter reveal">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="react">React</button>
+                    <button class="filter-btn" data-filter="laravel">Laravel</button>
+                    <button class="filter-btn" data-filter="node">Node.js</button>
+                    <button class="filter-btn" data-filter="vanilla">HTML5/JS</button>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1: Business Website -->
+                    <article class="card glass-card project-card reveal reveal-up" data-category="react">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_business.png" alt="Business Website Landing Mockup" class="project-img" loading="lazy" width="600" height="380">
+                            <div class="project-category-badge">React & Tailwind</div>
+                        </div>
+                        <div class="project-info-content">
+                            <h3>Business Website</h3>
+                            <p class="project-desc">A premium corporate website built with React and Tailwind CSS, focusing on modern aesthetics, fast load times, and dynamic user interfaces to establish strong brand trust.</p>
+                            <div class="project-tech-tags">
+                                <span>React.js</span>
+                                <span>Tailwind CSS</span>
+                                <span>JavaScript</span>
+                                <span>Figma</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                                    <i data-lucide="external-link" class="btn-icon-sm"></i> Live Demo
+                                </a>
+                                <a href="#contact" class="btn btn-outline btn-sm">
+                                    <i data-lucide="info" class="btn-icon-sm"></i> View Details
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: E-Commerce Store -->
+                    <article class="card glass-card project-card reveal reveal-up" data-category="laravel" style="transition-delay: 100ms;">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_ecommerce.png" alt="E-Commerce Store Mockup" class="project-img" loading="lazy" width="600" height="380">
+                            <div class="project-category-badge">Laravel Stack</div>
+                        </div>
+                        <div class="project-info-content">
+                            <h3>E-Commerce Store</h3>
+                            <p class="project-desc">A full-featured online store utilizing Laravel and MySQL, complete with secure payment gateway integrations, product filtering, user dashboards, and admin panel.</p>
+                            <div class="project-tech-tags">
+                                <span>Laravel</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>Bootstrap</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                                    <i data-lucide="external-link" class="btn-icon-sm"></i> Live Demo
+                                </a>
+                                <a href="#contact" class="btn btn-outline btn-sm">
+                                    <i data-lucide="info" class="btn-icon-sm"></i> View Details
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: CRM System -->
+                    <article class="card glass-card project-card reveal reveal-up" data-category="node">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_crm.png" alt="CRM Management System Mockup" class="project-img" loading="lazy" width="600" height="380">
+                            <div class="project-category-badge">MERN / Node.js</div>
+                        </div>
+                        <div class="project-info-content">
+                            <h3>CRM System</h3>
+                            <p class="project-desc">A custom Customer Relationship Management dashboard built using Node.js, Express, and MongoDB. Features real-time analytics, user role management, and robust lead tracking.</p>
+                            <div class="project-tech-tags">
+                                <span>Node.js</span>
+                                <span>Express.js</span>
+                                <span>MongoDB</span>
+                                <span>React.js</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                                    <i data-lucide="external-link" class="btn-icon-sm"></i> Live Demo
+                                </a>
+                                <a href="#contact" class="btn btn-outline btn-sm">
+                                    <i data-lucide="info" class="btn-icon-sm"></i> View Details
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Portfolio Website -->
+                    <article class="card glass-card project-card reveal reveal-up" data-category="vanilla" style="transition-delay: 100ms;">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_portfolio.png" alt="Portfolio Website Design Mockup" class="project-img" loading="lazy" width="600" height="380">
+                            <div class="project-category-badge">Vanilla JS & CSS</div>
+                        </div>
+                        <div class="project-info-content">
+                            <h3>Portfolio Website</h3>
+                            <p class="project-desc">A sleek, dark, glassmorphic portfolio utilizing HTML5, CSS3, and JavaScript, demonstrating modern web animations, high performance, and absolute responsive layout.</p>
+                            <div class="project-tech-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>GitHub</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                                    <i data-lucide="external-link" class="btn-icon-sm"></i> Live Demo
+                                </a>
+                                <a href="#contact" class="btn btn-outline btn-sm">
+                                    <i data-lucide="info" class="btn-icon-sm"></i> View Details
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Development Process Section -->
+        <section class="process-section section-padding" id="process">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="subtitle">My Workflow</span>
+                    <h2 class="section-title">Development Process</h2>
+                    <p class="section-desc">A structured step-by-step roadmap showing how I take raw ideas and systematically develop them into production-ready platforms.</p>
+                </div>
+                
+                <div class="process-timeline">
+                    <!-- Step 1 -->
+                    <div class="process-step reveal reveal-left">
+                        <div class="process-number">01</div>
+                        <div class="card glass-card process-content">
+                            <h3>Requirement Analysis</h3>
+                            <p>We begin with deep consultation to list business specifications, gather branding items, outline users, and establish solid deliverables.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="process-step reveal reveal-right">
+                        <div class="process-number">02</div>
+                        <div class="card glass-card process-content">
+                            <h3>Planning</h3>
+                            <p>Drafting information architecture, wireframing layout logic, designing relational databases, and selecting optimal web development stacks.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div class="process-step reveal reveal-left">
+                        <div class="process-number">03</div>
+                        <div class="card glass-card process-content">
+                            <h3>UI/UX Design</h3>
+                            <p>Creating functional prototypes, color themes, spacing guides, typography styles, and interactive designs to secure final client alignment.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4 -->
+                    <div class="process-step reveal reveal-right">
+                        <div class="process-number">04</div>
+                        <div class="card glass-card process-content">
+                            <h3>Development</h3>
+                            <p>Writing clean structural HTML, implementing responsive styles, programming backend microservices, and connecting modules smoothly.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 5 -->
+                    <div class="process-step reveal reveal-left">
+                        <div class="process-number">05</div>
+                        <div class="card glass-card process-content">
+                            <h3>Testing</h3>
+                            <p>Running detailed functional checks, responsiveness checks across screen sizes, loading speed audits, and scanning code for security vulnerabilities.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 6 -->
+                    <div class="process-step reveal reveal-right">
+                        <div class="process-number">06</div>
+                        <div class="card glass-card process-content">
+                            <h3>Deployment</h3>
+                            <p>Setting up domains, pointing web servers, configuring SSL certificates, performing live operational checks, and handing over access.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section section-padding" id="testimonials">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="subtitle">Success Stories</span>
+                    <h2 class="section-title">Client Reviews</h2>
+                    <p class="section-desc">Read feedback from clients who partner with me to deliver their custom business websites and management platforms.</p>
+                </div>
+                
+                <div class="testimonials-slider-container reveal">
+                    <div class="testimonials-wrapper">
+                        <!-- Review 1 -->
+                        <div class="card glass-card testimonial-card active">
+                            <div class="stars">
+                                <i data-lucide="star" class="star-icon fill-gold"></i>
+                                <i data-lucide="star" class="star-icon fill-gold"></i>
+                                <i data-lucide="star" class="star-icon fill-gold"></i>
+                                <i data-lucide="star" class="star-icon fill-gold"></i>
+                                <i data-lucide="star" class="star-icon fill-gold"></i>
+                            </div>
+                            <blockquote class="testimonial-text">
+                                "Farhan developed our corporate dashboard web portal from scratch. His attention to design details, structured coding style, and timely progress updates made the process incredibly stress-free. The system works flawlessly!"
+                            </blockquote>
+                            <div class="client-info">
+                                <div class="client-meta">
+                                    <cite class="client-name">Sarah Jenkins</cite>
+                                    <span class="client-role">Product Director, TechVibe Inc.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review 2 -->
+                        <div class="card glass-card testimonial-card">
+                            <div class="stars">
+                                <i data-lucide="star" class="star-icon fill-gold"></i>
+                                <i data-lucide="star" class="star-icon fill-gold"></i>
+                                <i data-lucide="star" class="star-icon fill-gold"></i>
+                                <i data-lucide="star" class="star-icon fill-gold"></i>
+                                <i data-lucide="star" class="star-icon fill-gold"></i>
+                            </div>
+                            <blockquote class="testimonial-text">
+                                "We hired Farhan to redesign our e-commerce checkout logic and speed up load performance. Page load times were cut in half, and our conversions increased significantly. He is highly communicative and extremely professional."
+                            </blockquote>
+                            <div class="client-info">
+                                <div class="client-meta">
+                                    <cite class="client-name">Markus Thorne</cite>
+                                    <span class="client-role">Founder, Nexus Apparel</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review 3 -->
+                        <div class="card glass-card testimonial-card">
+                            <div class="stars">
+                                <i data-lucide="star" class="star-icon fill-gold"></i>
+                                <i data-lucide="star" class="star-icon fill-gold"></i>
+                                <i data-lucide="star" class="star-icon fill-gold"></i>
+                                <i data-lucide="star" class="star-icon fill-gold"></i>
+                                <i data-lucide="star" class="star-icon fill-gold"></i>
+                            </div>
+                            <blockquote class="testimonial-text">
+                                "Farhan delivered our internal CRM dashboard exactly as requested, integrating and mapping out database APIs beautifully. The codebase is incredibly clean, and our team adapted to the dashboard within days."
+                            </blockquote>
+                            <div class="client-info">
+                                <div class="client-meta">
+                                    <cite class="client-name">Sophia Ahmed</cite>
+                                    <span class="client-role">Operations Manager, Apex Logistics</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slider Nav Controls -->
+                    <div class="slider-controls">
+                        <button class="slider-btn prev-btn" id="prev-review" aria-label="Previous testimonial">
+                            <i data-lucide="arrow-left"></i>
+                        </button>
+                        <button class="slider-btn next-btn" id="next-review" aria-label="Next testimonial">
+                            <i data-lucide="arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section section-padding" id="faq">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="subtitle">Questions</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-desc">Clear answers to help you understand the custom services, responsive designs, and maintenance options I provide.</p>
+                </div>
+                
+                <div class="faq-accordion reveal">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item active">
+                        <button class="faq-question" id="faq-q1" aria-expanded="true" aria-controls="faq-a1">
+                            <span>What exact services do you offer?</span>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1" style="max-height: 200px;">
+                            <p>I offer end-to-end full stack web development services. This includes custom responsive website development (React, HTML5/CSS3), backend application development (PHP, Laravel, Node.js), API integration, custom CRM creation, WordPress development, speed optimization, and ongoing website maintenance.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="faq-item">
+                        <button class="faq-question" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">
+                            <span>Will my website be mobile-responsive?</span>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-answer" id="faq-a2" role="region" aria-labelledby="faq-q2">
+                            <p>Yes. Every single project I build is developed with a mobile-first philosophy. Your web application or website will scale and layout perfectly across standard mobile screens, tablets, laptops, and wide high-resolution desktop viewports.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="faq-item">
+                        <button class="faq-question" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">
+                            <span>Do you redesign existing websites?</span>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3">
+                            <p>Absolutely. I analyze existing web structures to upgrade user interfaces, optimize backend database speed, clean up legacy spaghetti code, and improve performance to increase search engine ranks and client conversion metrics.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="faq-item">
+                        <button class="faq-question" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">
+                            <span>What kind of ongoing support do you provide after deployment?</span>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-answer" id="faq-a4" role="region" aria-labelledby="faq-q4">
+                            <p>I provide flexible support options after delivery. This ranges from simple monthly check-ups (security audits, plugin updates, core backups) to fully dedicated service level agreements (SLAs) for adding ongoing features and custom updates.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="subtitle">Get In Touch</span>
+                    <h2 class="section-title">Let's Discuss Your Project</h2>
+                    <p class="section-desc">Have a project idea or a contract opportunity? Drop me a message, and I'll get back to you within 24 hours.</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info-wrapper reveal reveal-left">
+                        <div class="card glass-card info-card">
+                            <h3>Contact Information</h3>
+                            <p>Feel free to reach out via direct channels or follow my developer progress across social accounts.</p>
+                            
+                            <div class="info-details">
+                                <div class="info-item">
+                                    <div class="info-icon-box">
+                                        <i data-lucide="mail"></i>
+                                    </div>
+                                    <div>
+                                        <span>Email Me</span>
+                                        <a href="mailto:farhan.developer@example.com">farhan.developer@example.com</a>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <div class="info-icon-box">
+                                        <i data-lucide="phone"></i>
+                                    </div>
+                                    <div>
+                                        <span>Call / WhatsApp</span>
+                                        <a href="tel:+923001234567">+92 300 1234567</a>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <div class="info-icon-box">
+                                        <i data-lucide="map-pin"></i>
+                                    </div>
+                                    <div>
+                                        <span>Location</span>
+                                        <address>Lahore, Pakistan (Available Globally)</address>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="social-channels">
+                                <h4>Follow My Work</h4>
+                                <div class="social-links-grid">
+                                    <a href="https://github.com" class="social-btn" target="_blank" aria-label="GitHub Profile">
+                                        <i data-lucide="github"></i>
+                                    </a>
+                                    <a href="https://linkedin.com" class="social-btn" target="_blank" aria-label="LinkedIn Profile">
+                                        <i data-lucide="linkedin"></i>
+                                    </a>
+                                    <a href="https://facebook.com" class="social-btn" target="_blank" aria-label="Facebook Profile">
+                                        <i data-lucide="facebook"></i>
+                                    </a>
+                                    <a href="https://wa.me/923001234567" class="social-btn text-emerald" target="_blank" aria-label="WhatsApp Chat">
+                                        <i data-lucide="message-circle"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper reveal reveal-right">
+                        <div class="card glass-card form-card">
+                            <h3>Send Message</h3>
+                            
+                            <form id="contact-form" class="contact-form" action="#" method="POST">
+                                <div class="form-group">
+                                    <label for="form-name">Your Name</label>
+                                    <input type="text" id="form-name" name="name" required placeholder="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Your Email</label>
+                                    <input type="email" id="form-email" name="email" required placeholder="john@example.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-subject">Subject</label>
+                                    <input type="text" id="form-subject" name="subject" required placeholder="Project Proposal">
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-message">Your Message</label>
+                                    <textarea id="form-message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-full-width" id="form-submit-btn">
+                                    <span class="btn-text">Send Message</span>
+                                    <i data-lucide="send" class="btn-icon"></i>
+                                </button>
+                                <div class="form-feedback-message" id="form-feedback"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
 
     <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2024 Malik Farhan. All rights reserved.</p>
+    <footer class="site-footer reveal reveal-up">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#hero" class="logo">
+                    <img src="assets/logo.jpg" alt="FN Logo" class="logo-img">
+                    <span class="logo-text">FN</span>
+                </a>
+                <p class="footer-desc">Building premium, fast, secure, and modern web applications that turn complex ideas into business assets.</p>
+                <div class="footer-socials">
+                    <a href="https://github.com" target="_blank" aria-label="GitHub"><i data-lucide="github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="https://wa.me/923001234567" target="_blank" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#skills">Tech Stack</a></li>
+                    <li><a href="#projects">Portfolio Projects</a></li>
+                    <li><a href="#process">Development Process</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h4>Direct Connections</h4>
+                <p><i data-lucide="mail" class="footer-icon"></i> farhan.developer@example.com</p>
+                <p><i data-lucide="phone" class="footer-icon"></i> +92 300 1234567</p>
+                <p><i data-lucide="map-pin" class="footer-icon"></i> Lahore, Pakistan</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container bottom-container">
+                <p class="copyright">&copy; 2026 Farhan Nadeem. All Rights Reserved.</p>
+                <p class="designed-by">Crafted for Excellence</p>
+            </div>
         </div>
     </footer>
+    <!-- Custom Cursor -->
+    <div id="custom-cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-follower"></div>
+    </div>
 
-    <script src="script.js"></script>
+    <!-- Script File -->
+    <script src="js/main.js"></script>
 </body>
 </html>
